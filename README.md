@@ -6,6 +6,9 @@
 [![Documentation](https://github.com/Brent-Tunnicliff/REPLACE_ME/actions/workflows/documentation.yml/badge.svg)](https://github.com/Brent-Tunnicliff/REPLACE_ME/actions/workflows/documentation.yml)
 [![](https://img.shields.io/github/license/Brent-Tunnicliff/REPLACE_ME)](https://github.com/Brent-Tunnicliff/REPLACE_ME/blob/main/LICENSE)
 
+> [!WARNING]
+> This template has been made read-only and migrated to <https://github.com/Brent-Tunnicliff/template-lib-apple> with SHA-256 hash algorithm support. Us that instead.
+
 Template as a base for all my Apple libraries.
 
 After generating the repository find all cases of `REPLACE_ME` and `REPLACE-ME` and rename them.
