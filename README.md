@@ -7,7 +7,7 @@
 [![](https://img.shields.io/github/license/Brent-Tunnicliff/REPLACE_ME)](https://github.com/Brent-Tunnicliff/REPLACE_ME/blob/main/LICENSE)
 
 > [!WARNING]
-> This template has been made read-only and migrated to <https://github.com/Brent-Tunnicliff/template-lib-apple> with SHA-256 hash algorithm support. Us that instead.
+> This template has been made read-only and migrated to <https://github.com/Brent-Tunnicliff/template-lib-apple> with SHA-256 hash algorithm support. Use that instead.
 
 Template as a base for all my Apple libraries.
 
